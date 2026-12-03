@@ -1,6 +1,6 @@
 # geomilieu-handcheck
 
-[Read the complete report](Review and independent verification of an industrial noise model.pdf)
+[Read the complete report](https://github.com/madhavgopi3/geomilieu-handcheck/blob/main/Review%20and%20independent%20verification%20of%20an%20industrial%20noise%20model.pdf)
 
 Independent recalculation of one source–receiver path in an industrial noise model, used to verify the stored results of DGMR Geomilieu.
 
